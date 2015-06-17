@@ -6,8 +6,8 @@ Important methods:
 
 Example Arrays:
 Single array of MHFilterLabels - [ Freshman Label, Sophomore Label..]
-Double array/array of array of MHFilter Labels [ [Survey Question Label, Survey Question Label, Survey Question Label], [Survey Question Label, Survey Question Label]. This would correspond as an array of surveys, each with their own survey question arrays full of labels.
-Double array/array of MHFilterLabels (only one array) [/[Interaction Label, Interaction Label/]] This would correspond to one interaction with labels such as Personal Evangelism, etc. and is treated like the single array
+Double array/array of array of MHFilter Labels [ \[Survey Question Label, Survey Question Label, Survey Question Label\], [Survey Question Label, Survey Question Label]. This would correspond as an array of surveys, each with their own survey question arrays full of labels.
+Double array/array of MHFilterLabels (only one array) [\[Interaction Label, Interaction Label\]] This would correspond to one interaction with labels such as Personal Evangelism, etc. and is treated like the single array
 
 A non-hierarchy manager means the manager does not care to collapse/expand, the single section in its section array keeps track of itself. 
 An example of this would be Labels

@@ -1,6 +1,7 @@
 This class drives collapsing/expanding functionality for itself and an array of MHFilterSections. 
 
 Important methods:
+
 `(void)setDataWithFilterNames:(NSArray*)filterNames headerTitles:(NSArray*)headerTitles` - This method can take a double array (array of arrays) or single array for filterNames. If the double array contains only one array it treats the setup the same as a single array, which means a non-hierarchy manager.
 
 A non-hierarchy manager means the manager does not care to collapse/expand, the single section in its section array keeps track of itself. 

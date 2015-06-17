@@ -12,7 +12,7 @@ The FilterViewController gets notified by the MHCollapsibleViewManager to create
 
 Other than handling the delegate methods for the modal types, it also has an array of MHFilterLabels. These labels correspond to the cells shown in the UI under the header cell, so Survey Questions under Survey.
 
-The MHCollapsibleSection shares a few design features as the manager:
+The MHCollapsibleSection shares a few design features with the manager:
 * Idenfitiers - the section has a plural and single identifier like the manager
 * ToggleCollapse code - the code piece that actually expands/collapses rows by deleting/inserting in tableview is very similar to the manager
 * Expanded boolean - both manager and section have a boolean corresponding if they are expanded or collapsed

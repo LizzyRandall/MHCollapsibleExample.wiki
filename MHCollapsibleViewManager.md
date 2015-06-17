@@ -11,11 +11,11 @@ Labels -> MHFilter Section
 
 A hierarchy manager means the manager itself will keep track of it's top row and expand/collapse the sections underneath. The children of the hierarchy manager would collapse/expand themselves as well.
 An example of this is the following:
-* Surveys - hierarchy manager
-** Survey Question - MHfilterSection, array index 1 - collapses/expands itself
-*** Survey Answer - index 1 of Section array of MHFilterLabels
-*** Survey Answer - index 2 of Section array of MHFilterLabels
-** Survey Question - MHfilterSection, array index 2 - collapses/expands itself
+*   Surveys - hierarchy manager
+**    Survey Question - MHfilterSection, array index 1 - collapses/expands itself
+***    Survey Answer - index 1 of Section array of MHFilterLabels
+***    Survey Answer - index 2 of Section array of MHFilterLabels
+**    Survey Question - MHfilterSection, array index 2 - collapses/expands itself
 
 `- (void)setTextIdentifierAndIndexWithSingleIdentifier:(NSString *)singleIdentifier pluralIdentifier:(NSString*)pluralIdentifier managerIndex:(NSUInteger)managerIndex`
 

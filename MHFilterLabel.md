@@ -16,3 +16,20 @@ Picker type - currentPickedRow and previousPickedRow are for keeping track of wh
 TextField - currentText and placeHolderText are specifically for the textfield type. currentText operates like the mutable results but it is text instead of boolean. placeHolderText is what shows up if there is no text typed by the user, good for description on what the user should do
 
 All types use the result keys/mutable results/results combo but the tableView/"CheckList" type is what has multiple values for those arrays. The mutableresults array is what gets looped and shown the user. A cancel makes results override mutableresults while a save makes results set as mutableresults.
+
+Notable methods:
+
+`(NSString*)getDescription`
+Returns the results currently for that label, i.e. what user selected before. This shows on the detail text on the cell.
+
+`(NSArray*)returnSelectedArray`
+Used by Manager to get the actual selected records to package them.
+
+`(void)toggleCheckedValueForRow:(NSUInteger)row`
+Toggles checkmark for CheckList type and toggles which row is selected for picker type
+
+`clearMutableResults versus clearSelectedResults`
+clearSelectedResults actually calls clearMutableResults but for certain types, other updates need to happen. clearMutableResults is exposed so the section can just clear the mutable results without changing modal information, which isn't needed for a full clear
+
+`(void)clearAndSaveChanges`
+This is a hard clear, meaning, mutableResults is completely cleared and then results is set as that copy

@@ -21,10 +21,9 @@ How long have you been in America 2+ years - 1 key/value pair
 
 The filter contains wrapper methods to create key/value pair and add it to its array along with returning keys at indexes or values at indexes.
 
-`
-- (void)addFilterWithKey:(NSString*)key value:(NSString*)value;
 
-- (NSString*)returnValueAtIndex:(NSUInteger)index;
+`(void)addFilterWithKey:(NSString*)key value:(NSString*)value;`
 
-- (NSString*)returnKeyAtIndex:(NSUInteger)index;
-`
+`(NSString*)returnValueAtIndex:(NSUInteger)index;`
+
+`(NSString*)returnKeyAtIndex:(NSUInteger)index;`

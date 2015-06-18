@@ -31,9 +31,6 @@ With the data implemented, see the buttonTapped method code
         
         [self dismissViewControllerAnimated:YES completion:nil];
     }
-The dismissing of the view controller itself is left up to the subclass so that the subclass can do more with the filtered data. If the dismissing was up to the filterviewcontroller, it could dismiss before notifications are sent out, etc. This could potentially be put in a method so it would go
-`FilterViewController create filter`
-`DoStuffMethod (?)`
-`FilterViewController dismiss itself`
+The dismissing of the view controller itself is left up to the subclass so that the subclass can do more with the filtered data. If the dismissing was up to the filterviewcontroller, it could dismiss before notifications are sent out, etc. on the subclass and the subclass would have to override the buttonTapped method and rewrite it, not the best. This is why dismissing itself is up to the subclass.
 
 

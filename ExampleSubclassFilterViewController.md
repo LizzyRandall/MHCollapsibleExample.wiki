@@ -22,7 +22,7 @@ This example uses methods to return hard coded data for each array
 'self.returnGuestbookArray..self.returnEngelsScaleArray..self.returnInternationalStudentsArray`
 
 With the data implemented, see the buttonTapped method code
-`- (void)buttonTapped:(UIBarButtonItem *)sender{
+`(void)buttonTapped:(UIBarButtonItem *)sender{
     
     [super buttonTapped:sender];
     

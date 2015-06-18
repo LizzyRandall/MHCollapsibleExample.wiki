@@ -11,10 +11,15 @@ Requirements for a subclass to actually show data and function:
 A subclassed FilterViewController can populate its managerArray. This example shows labels, surveys and interactions.
 
 Surveys are the complicated piece since they make a hierarchy in the UI such as:
+
 Surveys
+
 Survey 1
+
 Survey Question 1 - each with modal interaction/data
+
 Survey Question 2 - each with modal interaction/data
+
 Survey 2
 ..
 

@@ -1,12 +1,12 @@
 ExampleSubclassFilterViewController is the ThisIsAReallyLongNameForASubclass example controller.
 
-This shows how the data can be setup and how to successfully subclass the FilterViewController as is.
-
-`(void)createManagersAndPopulateData` is an empty method on FilterViewController but this can be subclassed and is a good title for what the method should do.
-
 Requirements for a subclass to actually show data and function:
 * Populate managerArray with MHCollapsibleViewManagers
 * Dismiss modal on buttonTapped for save button
+
+This shows how the data can be setup and how to successfully subclass the FilterViewController as is.
+
+`(void)createManagersAndPopulateData` is an empty method on FilterViewController but this can be subclassed and is a good title for what the method should do.
 
 A subclassed FilterViewController can populate its managerArray. This example shows labels, surveys and interactions.
 

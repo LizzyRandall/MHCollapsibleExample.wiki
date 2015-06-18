@@ -22,7 +22,7 @@ This example uses methods to return hard coded data for each array
 'self.returnGuestbookArray..self.returnEngelsScaleArray..self.returnInternationalStudentsArray`
 
 With the data implemented, see the buttonTapped method code
-`(void)buttonTapped:(UIBarButtonItem *)sender{
+```(void)buttonTapped:(UIBarButtonItem *)sender{
     
     [super buttonTapped:sender];
     
@@ -30,7 +30,7 @@ With the data implemented, see the buttonTapped method code
         
         [self dismissViewControllerAnimated:YES completion:nil];
     }
-}`
+}```
 The dismissing of the view controller itself is left up to the subclass so that the subclass can do more with the filtered data. If the dismissing was up to the filterviewcontroller, it could dismiss before notifications are sent out, etc. This could potentially be put in a method so it would go
 `FilterViewController create filter`
 `DoStuffMethod (?)`

@@ -24,7 +24,7 @@ Survey 2
 ..
 
 This example uses methods to return hard coded data for each array
-'self.returnGuestbookArray..self.returnEngelsScaleArray..self.returnInternationalStudentsArray`
+`self.returnGuestbookArray..self.returnEngelsScaleArray..self.returnInternationalStudentsArray`
 
 With the data implemented, see the buttonTapped method code
 
